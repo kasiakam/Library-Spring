@@ -25,7 +25,5 @@ public class Czytelnik {
 	private LocalDate dataRejestracji;
 	private Boolean aktywny;
 	
-	@JsonIgnore
-	@OneToMany(mappedBy="czytelnik")
-	private List<Wypozyczenie> wypozyczenie;
+	
 }

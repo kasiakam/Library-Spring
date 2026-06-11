@@ -30,7 +30,5 @@ public class Wolumen {
 	@ManyToOne
 	private Tytul tytul;
 	
-	@JsonIgnore
-	@OneToMany(mappedBy="wolumen")
-	private List<Wypozyczenie> wypozyczenia;
+	
 }

@@ -23,8 +23,5 @@ public class Tytul {
 	private Integer rokWydania;
 	private String kategoria;
 	
-	@JsonIgnore
-	@OneToMany(mappedBy="tytul")
-	private List<Wolumen> wolumeny;
-
+	
 }
